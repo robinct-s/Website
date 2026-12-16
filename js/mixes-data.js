@@ -129,5 +129,19 @@ window.MIXES_DATA = [
             { label: "SoundCloud", url: "https://on.soundcloud.com/8U5H5Vj4xFXP9OfWCq" }
         ],
         artworkRef: "assets/mixes/mix-11-8antasy.jpg"
+    },
+    {
+        id: "sns-radio",
+        title: "SNS Radio",
+        platform: "SNS Radio",
+        artworkCredit: "SNS Radio",
+        dateIso: "2026-12-16",
+        dateLabel: "16/12/2026",
+        length: "56:53",
+        links: [
+            { label: "YouTube", url: "https://youtu.be/2xoX0BZBD7c?si=wWTvw18bJobkX67h" },
+            { label: "SoundCloud", url: "https://soundcloud.com/sns-radio/w-azrel-sns-radio" }
+        ],
+        artworkRef: "assets/mixes/mix-12-snsradio.jpg"
     }
 ];
