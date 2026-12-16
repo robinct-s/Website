@@ -1,7 +1,7 @@
 window.LABEL_RELEASES_DATA = [
     {
         id: "world-cup-feint",
-        number: "WC01",
+        number: "WC000",
         title: "Feint",
         year: "2026",
         format: "Compilation",

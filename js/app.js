@@ -122,12 +122,18 @@ contentContainer.addEventListener('click', e => {
 
 function openMobileMenu() {
     document.body.classList.add('menu-open');
-    if (mobileMenuToggle) mobileMenuToggle.setAttribute('aria-expanded', 'true');
+    if (mobileMenuToggle) {
+        mobileMenuToggle.setAttribute('aria-expanded', 'true');
+        mobileMenuToggle.setAttribute('aria-label', 'Close menu');
+    }
 }
 
 function closeMobileMenu() {
     document.body.classList.remove('menu-open');
-    if (mobileMenuToggle) mobileMenuToggle.setAttribute('aria-expanded', 'false');
+    if (mobileMenuToggle) {
+        mobileMenuToggle.setAttribute('aria-expanded', 'false');
+        mobileMenuToggle.setAttribute('aria-label', 'Open menu');
+    }
 }
 
 if (mobileMenuToggle) {
@@ -145,8 +151,14 @@ document.addEventListener('click', event => {
     if (!clickedInsideNav && !clickedToggle) closeMobileMenu();
 });
 
+document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !document.body.classList.contains('menu-open')) return;
+    closeMobileMenu();
+    mobileMenuToggle.focus();
+});
+
 window.addEventListener('resize', () => {
-    if (window.innerWidth > 768) closeMobileMenu();
+    if (window.innerWidth > 1250) closeMobileMenu();
 });
 
 window.addEventListener("introanimationcomplete", () => {

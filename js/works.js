@@ -132,6 +132,10 @@
             soundcloud: "https://soundcloud.com/mizuha-cc/sets/isos-five-seasons?si=a0b799417ba241df8614018121999432&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
             bandcamp: "https://mizuhamizuha.bandcamp.com/album/isos-five-seasons-3"
         },
+        "gud-luck": {
+            soundcloud: "https://on.soundcloud.com/2Z9WPRrgBmlsF8rMFE",
+            bandcamp: "https://gudserben.bandcamp.com/track/azrel-noble"
+        },
         "end-sky-atlas": {
             bandcamp: "https://drumlesstrance.bandcamp.com/album/end-sky-atlas",
             spotify: "https://open.spotify.com/album/1TBUk3tcdhRDnIePwNlo5e?si=T34qYLigRlKEs1MtGi3AcQ",

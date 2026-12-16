@@ -74,14 +74,19 @@
 
         const streamTitle = makeTag("h4", "release-stream-title", "Listen");
         const streamList = makeTag("div", "release-stream-links");
-        const linkLabel = mix.linkLabel || (mix.link && /youtu\.?be/i.test(mix.link) ? "YouTube" : "SoundCloud");
-        const link = makeTag("a", "release-stream-link", linkLabel);
-        link.href = mix.link || "#";
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        link.dataset.uiSound = "streamLink";
-        link.dataset.uiHoverSound = "streamLinkHover";
-        streamList.appendChild(link);
+        const links = mix.links || [{
+            label: mix.linkLabel || (mix.link && /youtu\.?be/i.test(mix.link) ? "YouTube" : "SoundCloud"),
+            url: mix.link || "#"
+        }];
+        links.forEach(({ label, url }) => {
+            const link = makeTag("a", "release-stream-link", label);
+            link.href = url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.dataset.uiSound = "streamLink";
+            link.dataset.uiHoverSound = "streamLinkHover";
+            streamList.appendChild(link);
+        });
 
         copy.appendChild(facts);
         copy.appendChild(streamTitle);

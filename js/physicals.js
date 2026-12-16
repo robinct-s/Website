@@ -100,7 +100,9 @@
             }
             copy.appendChild(bonus);
         }
-        if (item.purchaseUrl) {
+        if (item.soldOut) {
+            copy.appendChild(makeTag("p", "physical-sold-out", "Sold out"));
+        } else if (item.purchaseUrl) {
             const purchase = makeTag("div", "release-stream-links physical-purchase-links");
             const link = makeTag("a", "release-stream-link physical-purchase-link", "Purchase");
             link.href = item.purchaseUrl;

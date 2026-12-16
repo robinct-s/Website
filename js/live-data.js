@@ -1,13 +1,66 @@
 window.LIVE_EVENTS_DATA = {
-    upcoming: [
+    upcoming: [],
+    archive: [
+        {
+            name: "Azrel China Tour",
+            city: "NuLab, Chengdu CN",
+            dateIso: "2026-12-05",
+            dateLabel: "05/12/2026"
+        },
+        {
+            name: "Azrel China Tour",
+            city: "SD Livehouse, Guangzhou CN",
+            dateIso: "2026-12-04",
+            dateLabel: "04/12/2026"
+        },
+        {
+            name: "Azrel China Tour",
+            city: "Loopy, Hangzhou CN",
+            dateIso: "2026-11-28",
+            dateLabel: "28/11/2026"
+        },
+        {
+            name: "Azrel China Tour",
+            city: "Heim, Shanghai CN",
+            dateIso: "2026-11-27",
+            dateLabel: "27/11/2026"
+        },
+        {
+            name: "AMTRA",
+            city: "Forestlimit, Tokyo JP",
+            dateIso: "2026-11-22",
+            dateLabel: "22/11/2026"
+        },
+        {
+            name: "Human Hearts",
+            city: "Human Arts Studio, Ibaraki JP",
+            dateIso: "2026-11-21",
+            dateLabel: "21/11/2026"
+        },
+        {
+            name: "ODYXIA MASSACRE",
+            city: "Forestlimit, Tokyo JP",
+            dateIso: "2026-11-18",
+            dateLabel: "18/11/2026"
+        },
+        {
+            name: "SOAR7: Azrel",
+            city: "Cakeshop, Seoul KR",
+            dateIso: "2026-11-14",
+            dateLabel: "14/11/2026"
+        },
+        {
+            name: "PTR-007: Azrel",
+            city: "Pistil, Seoul KR",
+            dateIso: "2026-11-13",
+            dateLabel: "13/11/2026"
+        },
         {
             name: "Reves x PaT",
             city: "Oliva, Milan IT",
             dateIso: "2026-10-17",
             dateLabel: "17/10/2026"
-        }
-    ],
-    archive: [
+        },
         {
             name: "Sucker Punch",
             city: "XLR, Manchester UK",

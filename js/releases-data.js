@@ -445,6 +445,23 @@ window.RELEASES_DATA = [
         ]
     },
     {
+        id: "gud-luck",
+        catalog: "fragments",
+        number: "18",
+        title: "GUD LUCK !!",
+        year: "2026",
+        format: "Compilation",
+        label: "Gud Serben",
+        trackCount: 1,
+        artworkRef: "assets/releases/brelease-18-gudluck!!.jpg",
+        artworkCredit: "Julian",
+        mixCredit: "Robin Tetlow-Shooter",
+        masterCredit: "Alakaij",
+        tracks: [
+            { title: "Noble", duration: "4:31" }
+        ]
+    },
+    {
         id: "remember",
         catalog: "fragments",
         number: "10",

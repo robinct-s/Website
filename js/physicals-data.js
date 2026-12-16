@@ -3,6 +3,7 @@ window.PHYSICALS_DATA = [
         id: "relay-cd",
         title: "Relay",
         format: "CD",
+        soldOut: true,
         edition: "24",
         release: "2026",
         information: "Very limited CD release in conjunction with the A/V installation Phyto-Relay I.1. 05/06/2026 to 18/06/2026. School of Digital Art, Manchester. All tracks incorporate samples from the installation's generative [no AI] audio output.",

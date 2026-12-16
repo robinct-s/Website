@@ -87,5 +87,47 @@ window.MIXES_DATA = [
         length: "59:27",
         link: "https://soundcloud.com/radio_trauma/radio-trauma-071-azrel?in=azzrell/sets/mixes&si=3a000848d4fe4f31b89a9d4fff07ca37&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
         artworkRef: "assets/mixes/mix-07-radio-trauma.jpg"
+    },
+    {
+        id: "visla-fm",
+        title: "VISLA FM",
+        platform: "VISLA FM",
+        artworkCredit: "VISLA FM",
+        dateIso: "2026-11-14",
+        dateLabel: "14/11/2026",
+        length: "58:03",
+        links: [
+            { label: "YouTube", url: "https://youtu.be/6NWCcmWetBc?si=1EiqlnhZ6fIJk-8L" },
+            { label: "SoundCloud", url: "https://on.soundcloud.com/9cVfSzVSgM2CU8UE8g" }
+        ],
+        artworkRef: "assets/mixes/mix-9-visla.jpg"
+    },
+    {
+        id: "room-303-radio",
+        title: "Room 303 Radio",
+        platform: "Room 303 Radio",
+        artworkCredit: "Room 303 Radio",
+        dateIso: "2026-11-17",
+        dateLabel: "17/11/2026",
+        length: "49:08",
+        links: [
+            { label: "YouTube", url: "https://youtu.be/HMizGDGyoHg?si=U8E_nAHP4z4f9jz8" },
+            { label: "SoundCloud", url: "https://on.soundcloud.com/425L7exWtasLlJstuT" }
+        ],
+        artworkRef: "assets/mixes/mix-10-room303.jpg"
+    },
+    {
+        id: "8antasy-radio",
+        title: "8ANTASY RADIO",
+        platform: "8ANTASY",
+        artworkCredit: "8ANTASY",
+        dateIso: "2026-12-12",
+        dateLabel: "12/12/2026",
+        length: "56:53",
+        links: [
+            { label: "YouTube", url: "https://youtu.be/09RUmDgcYFo?si=A-TcQDOW6EfbSsNp" },
+            { label: "SoundCloud", url: "https://on.soundcloud.com/8U5H5Vj4xFXP9OfWCq" }
+        ],
+        artworkRef: "assets/mixes/mix-11-8antasy.jpg"
     }
 ];
